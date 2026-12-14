@@ -10,7 +10,7 @@
         }
     ],
     "require": {
-        "phpmailer/phpmailer": "~6.1"
+        "phpmailer/phpmailer": "^6.5 || ^7.4"
     },
     
     "minimum-stability": "dev",
